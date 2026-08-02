@@ -14,7 +14,7 @@ Everything lives in one SQLite file on your machine. No account, no telemetry, n
 
 <sub>**Zero native dependencies** — SQLite is Node 24's built-in `node:sqlite`, so `pnpm install` cannot fail on node-gyp · **7.8s** clean-clone install · **52 tests** · **<15ms** hybrid search, exact rather than approximate</sub>
 
-[**Website**](https://micaho26.github.io/sift) · [**Showcase**](https://micaho26.github.io/sift/showcase) · [Architecture](https://github.com/micaho26/sift/blob/main/docs/ARCHITECTURE.md) · [Scoring model](https://github.com/micaho26/sift/blob/main/docs/SCORING.md)
+[**Website**](https://micaho26.github.io/sift/) · [**Showcase**](https://micaho26.github.io/sift/showcase/) · [Architecture](https://github.com/micaho26/sift/blob/main/docs/ARCHITECTURE.md) · [Scoring model](https://github.com/micaho26/sift/blob/main/docs/SCORING.md)
 
 ---
 
