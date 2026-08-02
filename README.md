@@ -12,7 +12,7 @@ It collects from X, 小红书, Hacker News, arXiv, GitHub, Hugging Face, Reddit 
 
 Everything lives in one SQLite file on your machine. No account, no telemetry, no API key required.
 
-<sub>**Zero native dependencies** — SQLite is Node 24's built-in `node:sqlite`, so `pnpm install` cannot fail on node-gyp · **7.8s** clean-clone install · **52 tests** · **<15ms** hybrid search, exact rather than approximate</sub>
+<sub>**Zero native dependencies** — SQLite is Node 24's built-in `node:sqlite`, so `pnpm install` cannot fail on node-gyp · **7.8s** clean-clone install · **75 tests** · **<15ms** hybrid search, exact rather than approximate</sub>
 
 [**Website**](https://micaho26.github.io/sift/) · [**Showcase**](https://micaho26.github.io/sift/showcase/) · [Architecture](https://github.com/micaho26/sift/blob/main/docs/ARCHITECTURE.md) · [Scoring model](https://github.com/micaho26/sift/blob/main/docs/SCORING.md)
 
